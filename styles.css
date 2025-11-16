@@ -1,0 +1,36 @@
+body {
+background-color: beige;
+font-family: Times new roman;
+text-align: justify;
+}
+
+p {
+	 color:nude;
+}
+
+h1 {
+	color:brown;
+}
+
+h2 {
+	color: maroon;
+}
+
+#start {
+	background-color:pink;
+	border-top:solid 2px purple;
+	border-top-style:dotted;
+}
+
+u1 {
+	list-style-type:none;
+	width:200px;
+	background-color: #ffadad;
+}
+
+li a {
+	display:block;
+	color; black;
+	text-decoration; none;
+	padding; 8px 16px;
+
